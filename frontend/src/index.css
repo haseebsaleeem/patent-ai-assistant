@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid #e0a84c;
+    outline-offset: 2px;
+  }
+  ::selection {
+    background-color: rgba(224, 168, 76, 0.25);
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-line rounded-card shadow-card;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-pill px-3 py-1 text-xs font-semibold uppercase tracking-wide;
+  }
+  .chip {
+    @apply inline-block rounded-pill border border-line bg-surface-raised px-2.5 py-1 font-mono text-[11px] text-ink-muted;
+  }
+  .input-field {
+    @apply w-full rounded-input border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:border-accent transition-colors;
+  }
+  .btn-primary {
+    @apply w-full rounded-input bg-accent px-6 py-3 text-sm font-semibold text-canvas transition-colors hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
