@@ -12,6 +12,7 @@ An AI-powered tool that takes a plain-language description of a product or inven
 
 ## Architecture
 
+
 ┌─────────────┐      REST API      ┌──────────────────┐
 │   React     │ ─────────────────> │     FastAPI       │
 │  (Vite +    │ <───────────────── │     Backend        │
@@ -25,6 +26,8 @@ An AI-powered tool that takes a plain-language description of a product or inven
 │            │ │  vector   │ │  history)   │
 │            │ │  search)  │ │             │
 └────────────┘ └───────────┘ └─────────────┘
+
+
 
 The service layer (`app/services/`) is deliberately isolated by responsibility:
 - `ai_service.py` — every call to Groq (reasoning) and Sentence Transformers (embeddings) goes through here
@@ -51,27 +54,27 @@ Routes, schemas, and the database layer never talk to Groq, FAISS, or the corpus
 patent-ai-assistant/
 ├── backend/
 │   ├── app/
-│   │   ├── main.py                  # FastAPI entry point
-│   │   ├── core/                    # config, logging
-│   │   ├── api/routes/              # search.py, history.py
-│   │   ├── models/                  # SQLAlchemy models (search history)
-│   │   ├── schemas/                 # Pydantic request/response models
-│   │   ├── services/                # ai_service, patent_service, similarity_service, novelty_service
-│   │   └── utils/                   # custom exceptions
+│   │   ├── main.py                  
+│   │   ├── core/                    
+│   │   ├── api/routes/              
+│   │   ├── models/                  
+│   │   ├── schemas/             
+│   │   ├── services/              
+│   │   └── utils/                 
 │   ├── scripts/
-│   │   ├── fetch_dataset.py         # pulls the HUPD corpus from Hugging Face
-│   │   └── build_embeddings.py      # cleans corpus + builds the FAISS index
+│   │   ├── fetch_dataset.py       
+│   │   └── build_embeddings.py      
 │   ├── data/
-│   │   ├── raw/                     # raw corpus CSV (not committed)
-│   │   ├── processed/               # cleaned corpus (parquet)
-│   │   └── index/                   # FAISS index files
-│   ├── tests/                       # pytest suite
+│   │   ├── raw/                     
+│   │   ├── processed/               
+│   │   └── index/                   
+│   ├── tests/                     
 │   └── requirements.txt
 └── frontend/
 ├── src/
-│   ├── pages/                   # SearchPage, ResultsPage, HistoryPage
-│   ├── components/               # PatentCard, RiskStamp, SimilarityGauge, Layout
-│   └── api/client.js             # backend API wrapper
+│   ├── pages/                  
+│   ├── components/               
+│   └── api/client.js             
 └── package.json
 
 ## Getting Started
