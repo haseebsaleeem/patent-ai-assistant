@@ -12,6 +12,11 @@ class Settings(BaseSettings):
     # Database
     database_url: str = "sqlite:///./data/app.db"
 
+    epo_ops_consumer_key: str = ""
+    epo_ops_consumer_secret: str = ""
+    epo_ops_base_url: str = "https://ops.epo.org/3.2/rest-services"
+    epo_ops_auth_url: str = "https://ops.epo.org/3.2/auth/accesstoken"
+
     # App
     environment: str = "development"
     cors_origins: str = "http://localhost:5173"

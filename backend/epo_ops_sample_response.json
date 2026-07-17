@@ -1,0 +1,726 @@
+{
+  "ops:world-patent-data": {
+    "@xmlns": {
+      "ops": "http://ops.epo.org",
+      "$": "http://www.epo.org/exchange",
+      "xlink": "http://www.w3.org/1999/xlink"
+    },
+    "ops:biblio-search": {
+      "@total-result-count": "502",
+      "@publications-count": "3",
+      "ops:query": {
+        "$": "ta = \"water bottle\" AND ta = sensor",
+        "@syntax": "CQL"
+      },
+      "ops:range": {
+        "@begin": "1",
+        "@end": "3"
+      },
+      "ops:search-result": {
+        "exchange-documents": [
+          {
+            "exchange-document": {
+              "@system": "ops.epo.org",
+              "@family-id": "99805281",
+              "@country": "US",
+              "@doc-number": "20260137224",
+              "@kind": "A1",
+              "bibliographic-data": {
+                "publication-reference": {
+                  "document-id": [
+                    {
+                      "@document-id-type": "docdb",
+                      "country": {
+                        "$": "US"
+                      },
+                      "doc-number": {
+                        "$": "20260137224"
+                      },
+                      "kind": {
+                        "$": "A1"
+                      },
+                      "date": {
+                        "$": "20260521"
+                      }
+                    },
+                    {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "US20260137224"
+                      },
+                      "date": {
+                        "$": "20260521"
+                      }
+                    }
+                  ]
+                },
+                "classifications-ipcr": {
+                  "classification-ipcr": {
+                    "@sequence": "1",
+                    "text": {
+                      "$": "A47G  19/    22            A I"
+                    }
+                  }
+                },
+                "patent-classifications": {
+                  "patent-classification": [
+                    {
+                      "@sequence": "1",
+                      "classification-scheme": {
+                        "@office": "EP",
+                        "@scheme": "CPCI"
+                      },
+                      "section": {
+                        "$": "A"
+                      },
+                      "class": {
+                        "$": "47"
+                      },
+                      "subclass": {
+                        "$": "G"
+                      },
+                      "main-group": {
+                        "$": "19"
+                      },
+                      "subgroup": {
+                        "$": "2227"
+                      },
+                      "classification-value": {
+                        "$": "I"
+                      },
+                      "generating-office": {
+                        "$": "US"
+                      }
+                    },
+                    {
+                      "@sequence": "2",
+                      "classification-scheme": {
+                        "@office": "EP",
+                        "@scheme": "CPCI"
+                      },
+                      "section": {
+                        "$": "A"
+                      },
+                      "class": {
+                        "$": "47"
+                      },
+                      "subclass": {
+                        "$": "G"
+                      },
+                      "main-group": {
+                        "$": "19"
+                      },
+                      "subgroup": {
+                        "$": "2227"
+                      },
+                      "classification-value": {
+                        "$": "I"
+                      },
+                      "generating-office": {
+                        "$": "EP"
+                      }
+                    },
+                    {
+                      "@sequence": "3",
+                      "classification-scheme": {
+                        "@office": "EP",
+                        "@scheme": "CPCI"
+                      },
+                      "section": {
+                        "$": "A"
+                      },
+                      "class": {
+                        "$": "47"
+                      },
+                      "subclass": {
+                        "$": "G"
+                      },
+                      "main-group": {
+                        "$": "2019"
+                      },
+                      "subgroup": {
+                        "$": "2238"
+                      },
+                      "classification-value": {
+                        "$": "I"
+                      },
+                      "generating-office": {
+                        "$": "US"
+                      }
+                    },
+                    {
+                      "@sequence": "4",
+                      "classification-scheme": {
+                        "@office": "EP",
+                        "@scheme": "CPCI"
+                      },
+                      "section": {
+                        "$": "A"
+                      },
+                      "class": {
+                        "$": "47"
+                      },
+                      "subclass": {
+                        "$": "G"
+                      },
+                      "main-group": {
+                        "$": "2019"
+                      },
+                      "subgroup": {
+                        "$": "2238"
+                      },
+                      "classification-value": {
+                        "$": "I"
+                      },
+                      "generating-office": {
+                        "$": "EP"
+                      }
+                    }
+                  ]
+                },
+                "application-reference": {
+                  "@doc-id": "649707209",
+                  "document-id": [
+                    {
+                      "@document-id-type": "docdb",
+                      "country": {
+                        "$": "US"
+                      },
+                      "doc-number": {
+                        "$": "202519328159"
+                      },
+                      "kind": {
+                        "$": "A"
+                      }
+                    },
+                    {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "US202519328159"
+                      },
+                      "date": {
+                        "$": "20250914"
+                      }
+                    },
+                    {
+                      "@document-id-type": "original",
+                      "doc-number": {
+                        "$": "19328159"
+                      }
+                    }
+                  ]
+                },
+                "priority-claims": {
+                  "priority-claim": [
+                    {
+                      "@sequence": "1",
+                      "@kind": "national",
+                      "document-id": [
+                        {
+                          "@document-id-type": "epodoc",
+                          "doc-number": {
+                            "$": "US202463694804P"
+                          },
+                          "date": {
+                            "$": "20240914"
+                          }
+                        },
+                        {
+                          "@document-id-type": "original",
+                          "doc-number": {
+                            "$": "63694804"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "@sequence": "2",
+                      "@kind": "national",
+                      "document-id": {
+                        "@document-id-type": "epodoc",
+                        "doc-number": {
+                          "$": "US202519328159"
+                        },
+                        "date": {
+                          "$": "20250914"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "parties": {
+                  "applicants": {
+                    "applicant": [
+                      {
+                        "@sequence": "1",
+                        "@data-format": "epodoc",
+                        "applicant-name": {
+                          "name": {
+                            "$": "DIGGLE ANDREW CHRISTOPHER [AU]"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "1",
+                        "@data-format": "original",
+                        "applicant-name": {
+                          "name": {
+                            "$": "DIGGLE ANDREW CHRISTOPHER"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "inventors": {
+                    "inventor": [
+                      {
+                        "@sequence": "1",
+                        "@data-format": "epodoc",
+                        "inventor-name": {
+                          "name": {
+                            "$": "DIGGLE ANDREW CHRISTOPHER [AU]"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "1",
+                        "@data-format": "original",
+                        "inventor-name": {
+                          "name": {
+                            "$": "DIGGLE, ANDREW CHRISTOPHER"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "invention-title": {
+                  "$": "Smart Water Bottle with Air-Path Sip Detection and Real-Time On-Bottle Feedback",
+                  "@lang": "en"
+                }
+              },
+              "abstract": {
+                "@lang": "en",
+                "p": {
+                  "$": "[0000]    A hydration bottle provides immediate, sip-synchronised feedback using an air-path sensing architecture. A one-way air inlet valve in fluid communication with the bottle interior is instrumented by a pressure-responsive sensor that produces an electrical sip-event when a user withdraws liquid. An electronic control unit drives on-bottle actuators\u2014preferably LEDs that illuminate a light-diffusing flask\u2014within a real-time window (exemplary \u2264500 ms) of sip detection. Calibrated thresholds, filtering and optional orientation gating substantially prevent false triggers from shaking or slow ambient pressure changes. Preferred embodiments include a detachable base with an annular snap and gasket, a rechargeable battery and a USB-C interface; the LED module is disposed in the base to project light upward so the whole bottle glows. Secondary sensors may log consumption without affecting immediate actuation; connectivity and adaptive patterns are optional. (FIGS. 1-3.)"
+                }
+              }
+            }
+          },
+          {
+            "exchange-document": {
+              "@system": "ops.epo.org",
+              "@family-id": "99426222",
+              "@country": "CN",
+              "@doc-number": "224126331",
+              "@kind": "U",
+              "bibliographic-data": {
+                "publication-reference": {
+                  "document-id": [
+                    {
+                      "@document-id-type": "docdb",
+                      "country": {
+                        "$": "CN"
+                      },
+                      "doc-number": {
+                        "$": "224126331"
+                      },
+                      "kind": {
+                        "$": "U"
+                      },
+                      "date": {
+                        "$": "20260417"
+                      }
+                    },
+                    {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "CN224126331U"
+                      },
+                      "date": {
+                        "$": "20260417"
+                      }
+                    }
+                  ]
+                },
+                "classifications-ipcr": {
+                  "classification-ipcr": [
+                    {
+                      "@sequence": "1",
+                      "text": {
+                        "$": "A61L   2/    22            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "2",
+                      "text": {
+                        "$": "A61L   2/    24            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "3",
+                      "text": {
+                        "$": "A61L   2/    26            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "4",
+                      "text": {
+                        "$": "A61M  16/    00            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "5",
+                      "text": {
+                        "$": "A61M  16/    01            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "6",
+                      "text": {
+                        "$": "A61M  16/    08            A I"
+                      }
+                    }
+                  ]
+                },
+                "patent-classifications": {},
+                "application-reference": {
+                  "@doc-id": "648054384",
+                  "document-id": [
+                    {
+                      "@document-id-type": "docdb",
+                      "country": {
+                        "$": "CN"
+                      },
+                      "doc-number": {
+                        "$": "202520422276"
+                      },
+                      "kind": {
+                        "$": "U"
+                      }
+                    },
+                    {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "CN202520422276U"
+                      },
+                      "date": {
+                        "$": "20250311"
+                      }
+                    },
+                    {
+                      "@document-id-type": "original",
+                      "doc-number": {
+                        "$": "202520422276.2"
+                      }
+                    }
+                  ]
+                },
+                "priority-claims": {
+                  "priority-claim": {
+                    "@sequence": "1",
+                    "@kind": "national",
+                    "document-id": {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "CN202520422276U"
+                      },
+                      "date": {
+                        "$": "20250311"
+                      }
+                    }
+                  }
+                },
+                "parties": {
+                  "applicants": {
+                    "applicant": [
+                      {
+                        "@sequence": "1",
+                        "@data-format": "epodoc",
+                        "applicant-name": {
+                          "name": {
+                            "$": "TIANJIN SHENGNING BIOTECH CO LTD"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "1",
+                        "@data-format": "original",
+                        "applicant-name": {
+                          "name": {
+                            "$": "\u5929\u6d25\u5e02\u5723\u5b81\u751f\u7269\u79d1\u6280\u6709\u9650\u516c\u53f8"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "inventors": {
+                    "inventor": [
+                      {
+                        "@sequence": "1",
+                        "@data-format": "epodoc",
+                        "inventor-name": {
+                          "name": {
+                            "$": "ZHANG JUN"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "1",
+                        "@data-format": "original",
+                        "inventor-name": {
+                          "name": {
+                            "$": "\u5f20\u519b"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "invention-title": [
+                  {
+                    "$": "Internal loop sterilizer for anesthesia machine and breathing machine with double-loop system",
+                    "@lang": "en"
+                  },
+                  {
+                    "$": "\u4e00\u79cd\u53cc\u56de\u8def\u7cfb\u7edf\u9ebb\u9189\u673a\u3001\u547c\u5438\u673a\u5185\u90e8\u56de\u8def\u6d88\u6bd2\u673a",
+                    "@lang": "ol"
+                  }
+                ]
+              },
+              "abstract": [
+                {
+                  "@lang": "en",
+                  "p": {
+                    "$": "The utility model discloses a double-loop system anesthesia machine and breathing machine internal loop sterilizer, which comprises a case, a control unit, an atomization unit, a filter resolver, an evaporation unit and a breathing machine simulation device are arranged in the case, an air pump supplies air to an atomization generator, a water pump pumps water from a water bottle to add water to the atomization generator, and the atomization generator is connected with the evaporation unit. The liquid pump extracts disinfectant from the liquid medicine bottle to supply liquid medicine to the atomization generator, and a disinfection channel of the anaesthesia machine is formed. The high-pressure oxygen enters the evaporation bin, the pressure sensor judges the pressure, the temperature sensor judges the temperature, the liquid pump extracts the disinfectant from the liquid medicine bottle and stores the disinfectant in the liquid pump, and when the temperature and pressure conditions are met, the liquid pump injects the disinfectant into the evaporation bin to form a breathing machine disinfection channel. Through different passages, appropriate disinfection factors are provided for the anaesthesia machine and the breathing machine, one machine has two purposes, the internal loop disinfection machine of the anaesthesia machine and the breathing machine of a double-loop system is formed, the internal structure is simple and compact, efficient disinfection can be carried out, and operation is convenient and intelligent."
+                  }
+                },
+                {
+                  "@lang": "ol",
+                  "p": {
+                    "$": "\u672c\u5b9e\u7528\u65b0\u578b\u516c\u5f00\u4e86\u4e00\u79cd\u53cc\u56de\u8def\u7cfb\u7edf\u9ebb\u9189\u673a\u3001\u547c\u5438\u673a\u5185\u90e8\u56de\u8def\u6d88\u6bd2\u673a\uff0c\u5305\u62ec\u673a\u7bb1\uff0c\u673a\u7bb1\u5185\u8bbe\u7f6e\u6709\u63a7\u5236\u5355\u5143\u3001\u96fe\u5316\u5355\u5143\u3001\u8fc7\u6ee4\u89e3\u6790\u5668\u3001\u84b8\u53d1\u5355\u5143\u548c\u6a21\u62df\u547c\u5438\u673a\u88c5\u7f6e\uff0c\u6c14\u6cf5\u7ed9\u96fe\u5316\u53d1\u751f\u5668\u4f9b\u6c14\uff0c\u6c34\u6cf5\u4ece\u6c34\u74f6\u4e2d\u62bd\u53d6\u6c34\u7ed9\u96fe\u5316\u53d1\u751f\u5668\u52a0\u6c34\uff0c\u6db2\u6cf5\u4ece\u836f\u6db2\u74f6\u4e2d\u62bd\u53d6\u6d88\u6bd2\u6db2\u7ed9\u96fe\u5316\u53d1\u751f\u5668\u4f9b\u836f\u6db2\uff0c\u5f62\u6210\u9ebb\u9189\u673a\u6d88\u6bd2\u901a\u8def\uff1b\u9ad8\u538b\u6c27\u6c14\u8fdb\u5165\u84b8\u53d1\u4ed3\uff0c\u538b\u529b\u4f20\u611f\u5668\u5224\u65ad\u538b\u529b\uff0c\u6e29\u5ea6\u4f20\u611f\u5668\u5224\u65ad\u6e29\u5ea6\uff0c\u6db2\u6cf5\u4ece\u836f\u6db2\u74f6\u4e2d\u62bd\u53d6\u6d88\u6bd2\u6db2\u5b58\u50a8\u5728\u6db2\u6cf5\u4e2d\uff0c\u5f85\u6e29\u5ea6\u538b\u529b\u6761\u4ef6\u90fd\u6ee1\u8db3\u65f6\uff0c\u6db2\u6cf5\u5c06\u6d88\u6bd2\u6db2\u6ce8\u5165\u84b8\u53d1\u4ed3\u4e2d\uff0c\u5f62\u6210\u547c\u5438\u673a\u6d88\u6bd2\u901a\u8def\u3002\u901a\u8fc7\u4e0d\u540c\u7684\u901a\u8def\uff0c\u4e3a\u9ebb\u9189\u673a\u548c\u547c\u5438\u673a\u63d0\u4f9b\u5408\u9002\u7684\u6d88\u6bd2\u56e0\u5b50\uff0c\u4e00\u673a\u4e24\u7528\uff0c\u5f62\u6210\u53cc\u56de\u8def\u7cfb\u7edf\u9ebb\u9189\u673a\u3001\u547c\u5438\u673a\u5185\u90e8\u56de\u8def\u6d88\u6bd2\u673a\uff0c\u5185\u90e8\u7ed3\u6784\u7b80\u5355\u7d27\u51d1\uff0c\u80fd\u591f\u8fdb\u884c\u9ad8\u6548\u7684\u6d88\u6bd2\uff0c\u64cd\u4f5c\u65b9\u4fbf\u667a\u80fd\u3002"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "exchange-document": {
+              "@system": "ops.epo.org",
+              "@family-id": "98678021",
+              "@country": "CN",
+              "@doc-number": "223886667",
+              "@kind": "U",
+              "bibliographic-data": {
+                "publication-reference": {
+                  "document-id": [
+                    {
+                      "@document-id-type": "docdb",
+                      "country": {
+                        "$": "CN"
+                      },
+                      "doc-number": {
+                        "$": "223886667"
+                      },
+                      "kind": {
+                        "$": "U"
+                      },
+                      "date": {
+                        "$": "20260210"
+                      }
+                    },
+                    {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "CN223886667U"
+                      },
+                      "date": {
+                        "$": "20260210"
+                      }
+                    }
+                  ]
+                },
+                "classifications-ipcr": {
+                  "classification-ipcr": [
+                    {
+                      "@sequence": "1",
+                      "text": {
+                        "$": "A47J  27/    21            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "2",
+                      "text": {
+                        "$": "A47J  36/    00            A I"
+                      }
+                    },
+                    {
+                      "@sequence": "3",
+                      "text": {
+                        "$": "A47J  36/    32            A I"
+                      }
+                    }
+                  ]
+                },
+                "patent-classifications": {},
+                "application-reference": {
+                  "@doc-id": "644854298",
+                  "document-id": [
+                    {
+                      "@document-id-type": "docdb",
+                      "country": {
+                        "$": "CN"
+                      },
+                      "doc-number": {
+                        "$": "202520044792"
+                      },
+                      "kind": {
+                        "$": "U"
+                      }
+                    },
+                    {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "CN20252044792U"
+                      },
+                      "date": {
+                        "$": "20250108"
+                      }
+                    },
+                    {
+                      "@document-id-type": "original",
+                      "doc-number": {
+                        "$": "202520044792.6"
+                      }
+                    }
+                  ]
+                },
+                "priority-claims": {
+                  "priority-claim": {
+                    "@sequence": "1",
+                    "@kind": "national",
+                    "document-id": {
+                      "@document-id-type": "epodoc",
+                      "doc-number": {
+                        "$": "CN20252044792U"
+                      },
+                      "date": {
+                        "$": "20250108"
+                      }
+                    }
+                  }
+                },
+                "parties": {
+                  "applicants": {
+                    "applicant": [
+                      {
+                        "@sequence": "1",
+                        "@data-format": "epodoc",
+                        "applicant-name": {
+                          "name": {
+                            "$": "NINGBO JIALE INTELLIGENT TECHNOLOGY CO LTD"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "1",
+                        "@data-format": "original",
+                        "applicant-name": {
+                          "name": {
+                            "$": "\u5b81\u6ce2\u5609\u4e50\u667a\u80fd\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "inventors": {
+                    "inventor": [
+                      {
+                        "@sequence": "1",
+                        "@data-format": "epodoc",
+                        "inventor-name": {
+                          "name": {
+                            "$": "ZHANG YICHI"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "2",
+                        "@data-format": "epodoc",
+                        "inventor-name": {
+                          "name": {
+                            "$": "BAI RONGJIE"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "3",
+                        "@data-format": "epodoc",
+                        "inventor-name": {
+                          "name": {
+                            "$": "HE SHENG"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "1",
+                        "@data-format": "original",
+                        "inventor-name": {
+                          "name": {
+                            "$": "\u5f20\u4e00\u9a70"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "2",
+                        "@data-format": "original",
+                        "inventor-name": {
+                          "name": {
+                            "$": "\u767d\u8363\u6770"
+                          }
+                        }
+                      },
+                      {
+                        "@sequence": "3",
+                        "@data-format": "original",
+                        "inventor-name": {
+                          "name": {
+                            "$": "\u8d3a\u80dc"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "invention-title": [
+                  {
+                    "$": "Electric hot water bottle convenient to use",
+                    "@lang": "en"
+                  },
+                  {
+                    "$": "\u4e00\u79cd\u4f7f\u7528\u65b9\u4fbf\u7684\u7535\u70ed\u6c34\u74f6",
+                    "@lang": "ol"
+                  }
+                ]
+              },
+              "abstract": [
+                {
+                  "@lang": "en",
+                  "p": {
+                    "$": "The utility model relates to an electric hot water bottle convenient to use, which comprises a shell and an inner container arranged in the shell, a water level detection pipe which is communicated with the inner container and is vertically arranged is arranged outside the inner container, and a plurality of liquid level sensors are vertically arranged on the water level detection pipe at intervals; a control system electrically connected with the liquid level sensor is arranged in the shell and comprises a control panel arranged on the surface of the shell, and a liquid level display area is arranged on the control panel. The water level detection pipe communicated with the inner container is arranged outside the inner container, and the liquid level sensors electrically connected with the control system are vertically arranged on the water level detection pipe at intervals, so that the water level in the inner container can be detected and can be visually displayed through the control panel; in addition, the problem that the overall attractiveness is poor due to the fact that a transparent window is arranged can be avoided, and the use experience of the user is effectively improved."
+                  }
+                },
+                {
+                  "@lang": "ol",
+                  "p": {
+                    "$": "[0001]    \u672c\u5b9e\u7528\u65b0\u578b\u6d89\u53ca\u4e00\u79cd\u4f7f\u7528\u65b9\u4fbf\u7684\u7535\u70ed\u6c34\u74f6\uff0c\u5305\u62ec\u5916\u58f3\u548c\u8bbe\u4e8e\u6240\u8ff0\u5916\u58f3\u5185\u7684\u5185\u80c6\uff0c\u6240\u8ff0\u5185\u80c6\u5916\u8bbe\u6709\u4e0e\u6240\u8ff0\u5185\u80c6\u8fde\u901a\u4e14\u7ad6\u5411\u8bbe\u7f6e\u7684\u6c34\u4f4d\u68c0\u6d4b\u7ba1\uff0c\u6240\u8ff0\u6c34\u4f4d\u68c0\u6d4b\u7ba1\u4e0a\u7ad6\u5411\u95f4\u9694\u8bbe\u6709\u591a\u4e2a\u6db2\u4f4d\u4f20\u611f\u5668\uff1b\u6240\u8ff0\u5916\u58f3\u5185\u8bbe\u6709\u4e0e\u6240\u8ff0\u6db2\u4f4d\u4f20\u611f\u5668\u7535\u8fde\u63a5\u7684\u63a7\u5236\u7cfb\u7edf\uff0c\u6240\u8ff0\u63a7\u5236\u7cfb\u7edf\u5305\u62ec\u8bbe\u4e8e\u6240\u8ff0\u5916\u58f3\u8868\u9762\u7684\u63a7\u5236\u9762\u677f\uff0c\u6240\u8ff0\u63a7\u5236\u9762\u677f\u4e0a\u8bbe\u6709\u6db2\u4f4d\u663e\u793a\u533a\u57df\u3002\u901a\u8fc7\u5728\u6240\u8ff0\u5185\u80c6\u5916\u8bbe\u7f6e\u4e0e\u6240\u8ff0\u5185\u80c6\u8fde\u901a\u7684\u6240\u8ff0\u6c34\u4f4d\u68c0\u6d4b\u7ba1\uff0c\u5e76\u5728\u6240\u8ff0\u6c34\u4f4d\u68c0\u6d4b\u7ba1\u4e0a\u7ad6\u5411\u95f4\u9694\u8bbe\u7f6e\u591a\u4e2a\u4e0e\u6240\u8ff0\u63a7\u5236\u7cfb\u7edf\u7535\u8fde\u63a5\u7684\u6240\u8ff0\u6db2\u4f4d\u4f20\u611f\u5668\uff0c\u4e0d\u4ec5\u53ef\u4ee5\u5b9e\u73b0\u68c0\u6d4b\u6240\u8ff0\u5185\u80c6\u5185\u6c34\u4f4d\uff0c\u5e76\u901a\u8fc7\u6240\u8ff0\u63a7\u5236\u9762\u677f\u8fdb\u884c\u8f83\u4e3a\u76f4\u89c2\u5730\u663e\u793a\uff0c\u4ee5\u4fbf\u4e8e\u7528\u6237\u67e5\u770b\uff0c\u8fd8\u80fd\u907f\u514d\u8bbe\u7f6e\u900f\u660e\u89c6\u7a97\u5bfc\u81f4\u7684\u6574\u4f53\u7f8e\u89c2\u5ea6\u5dee\u7684\u95ee\u9898\uff0c\u6709\u6548\u63d0\u5347\u7528\u6237\u4f7f\u7528\u4f53\u9a8c\u3002"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

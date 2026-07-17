@@ -21,7 +21,7 @@ def search_patents(payload: SearchRequest, db: Session = Depends(get_db)):
 
         concepts = ai_service.extract_concepts(payload.idea_text)
         matches = similarity_service.find_similar_patents(
-            payload.idea_text, top_k=payload.top_k)
+            payload.idea_text, top_k=payload.top_k, keywords=concepts.get("keywords", []))
         print("\nFIRST MATCH:")
         print(matches[0])
         print(type(matches[0]["publication_number"]))
