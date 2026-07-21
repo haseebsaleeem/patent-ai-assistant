@@ -57,7 +57,7 @@ export default function PatentCard({ match, index }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-medium text-accent transition-colors hover:text-accent-hover"
                 >
-                    View full patent on Google Patents ↗
+                    View full patent on Espacenet ↗
                 </a>
             )}
         </div>

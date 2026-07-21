@@ -141,7 +141,13 @@ def _parse_document(exchange_doc: dict) -> dict:
             if a.get("@lang") == "en":
                 break
 
-    source_url = f"https://patents.google.com/patent/{publication_number}" if publication_number else None
+    if country and doc_number and kind:
+        source_url = (
+            f"https://worldwide.espacenet.com/publicationDetails/biblio"
+            f"?CC={country}&NR={doc_number}{kind}&KC={kind}&FT=D"
+        )
+    else:
+        source_url = None
 
     return {
         "publication_number": publication_number or "UNKNOWN",
