@@ -326,3 +326,23 @@ publication_number
 2026-07-21 16:23:03,474 | INFO     | patent_ai | Database initialized.
 2026-07-21 16:23:32,779 | INFO     | patent_ai | New search request: a smart watch that beeps alarm when your heart rate increases during workout...
 2026-07-21 16:23:39,853 | INFO     | patent_ai | Embedded 25/25 (single-process — small batch)
+2026-07-21 16:49:10,706 | INFO     | patent_ai | Loading embedding model 'all-MiniLM-L6-v2'...
+2026-07-21 16:49:17,520 | INFO     | patent_ai | Embedding model loaded. Vector dimension: 384
+2026-07-21 16:49:17,587 | INFO     | patent_ai | Starting Patent AI Assistant in 'development' mode
+2026-07-21 16:49:17,594 | INFO     | patent_ai | Database initialized.
+2026-07-22 16:21:41,141 | INFO     | patent_ai | Loading embedding model 'all-MiniLM-L6-v2'...
+2026-07-22 16:21:48,145 | INFO     | patent_ai | Embedding model loaded. Vector dimension: 384
+2026-07-22 16:21:48,239 | INFO     | patent_ai | Starting Patent AI Assistant in 'development' mode
+2026-07-22 16:21:48,258 | INFO     | patent_ai | Database initialized.
+2026-07-22 16:34:24,247 | INFO     | patent_ai | Loading embedding model 'all-MiniLM-L6-v2'...
+2026-07-22 16:34:31,175 | INFO     | patent_ai | Embedding model loaded. Vector dimension: 384
+2026-07-22 16:34:31,236 | INFO     | patent_ai | Starting Patent AI Assistant in 'development' mode
+2026-07-22 16:34:31,238 | INFO     | patent_ai | Database initialized.
+2026-07-22 16:54:27,355 | INFO     | patent_ai | Loading embedding model 'all-MiniLM-L6-v2'...
+2026-07-22 16:54:34,032 | INFO     | patent_ai | Embedding model loaded. Vector dimension: 384
+2026-07-22 16:54:34,096 | INFO     | patent_ai | Starting Patent AI Assistant in 'development' mode
+2026-07-22 16:54:34,102 | INFO     | patent_ai | Database initialized.
+2026-07-22 17:01:57,302 | INFO     | patent_ai | Loading embedding model 'all-MiniLM-L6-v2'...
+2026-07-22 17:02:03,810 | INFO     | patent_ai | Embedding model loaded. Vector dimension: 384
+2026-07-22 17:02:03,873 | INFO     | patent_ai | Starting Patent AI Assistant in 'development' mode
+2026-07-22 17:02:03,876 | INFO     | patent_ai | Database initialized.
